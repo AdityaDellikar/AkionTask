@@ -54,3 +54,12 @@ CET1 120000000, AT1 50000000, T2 25000000
 - Basic validation and consistency checks: `app/validator.py`.
 - Audit trail with rule references and evidence: `render_audit_trail` output.
 - Constrained scope: only COREP C 01.00 (Own Funds) is implemented.
+
+## Screenshots of the prototype
+<img width="866" height="352" alt="Screenshot 2026-02-07 at 6 45 52 PM" src="https://github.com/user-attachments/assets/89579e27-8daa-4ce2-b62d-87ee7d75de80" />
+
+<img width="1032" height="360" alt="Screenshot 2026-02-07 at 6 46 26 PM" src="https://github.com/user-attachments/assets/e5d0a745-526b-4811-8222-c8b7b9e70345" />
+
+<img width="1211" height="705" alt="Screenshot 2026-02-07 at 6 47 38 PM" src="https://github.com/user-attachments/assets/d3f7ac6c-6937-45cd-bad4-3a72884ee96d" />
+
+
