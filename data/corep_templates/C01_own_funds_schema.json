@@ -1,0 +1,31 @@
+{
+  "template": "C01.00",
+  "schema_version": "0.1",
+  "source_note": "Curated prototype schema aligned to a simplified PRA Own Funds excerpt.",
+  "fields": {
+    "010": {
+      "name": "Common Equity Tier 1 capital",
+      "required": true,
+      "source": "CET1",
+      "rule_reference": "PRA Own Funds 3.2"
+    },
+    "020": {
+      "name": "Additional Tier 1 capital",
+      "required": false,
+      "source": "AT1",
+      "rule_reference": "PRA Own Funds 3.5"
+    },
+    "030": {
+      "name": "Tier 2 capital",
+      "required": false,
+      "source": "T2",
+      "rule_reference": "PRA Own Funds 3.7"
+    },
+    "040": {
+      "name": "Total own funds",
+      "required": true,
+      "source": "TOTAL",
+      "rule_reference": "PRA Own Funds 3.9"
+    }
+  }
+}
